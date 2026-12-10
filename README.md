@@ -46,7 +46,8 @@ skillshare sync
 **By hand**, for Claude Code:
 
 ```bash
-git clone https://github.com/runkids/crafting-bookmarklets ~/.claude/skills/crafting-bookmarklets
+git clone https://github.com/runkids/crafting-bookmarklets
+cp -R crafting-bookmarklets/skills/crafting-bookmarklets ~/.claude/skills/
 ```
 
 Then ask your agent: *"Make me a bookmarklet that …"*
@@ -66,7 +67,7 @@ No coding needed. One sentence, one bookmark:
 | 🎓 Study | *"Read the paragraph I select out loud"* | The browser's built-in speech, one click away |
 | 💼 Work | *"Save this table as a file Excel can open"* | A CSV download with non-Latin text intact |
 
-More ideas, grouped by area: [`references/ideas.md`](references/ideas.md)
+More ideas, grouped by area: [`references/ideas.md`](skills/crafting-bookmarklets/references/ideas.md)
 
 ## Using what you get
 
@@ -103,6 +104,7 @@ When a bookmarklet is the wrong tool (it must run without a click, needs another
 ## Build by hand
 
 ```bash
+cd skills/crafting-bookmarklets
 node scripts/build.mjs patterns/panel.js --title "Word count" --lang en --out word-count.html
 open word-count.html
 ```
@@ -120,12 +122,14 @@ The build prints the bookmarklet's size and warns past Chrome's 2 MB limit.
 <summary>Repository layout</summary>
 
 ```text
-SKILL.md                     the workflow the agent follows
-patterns/*.js                one working tool per pattern
-references/ideas.md          requests by area, mapped to patterns
-references/page-interop.md   typing into framework inputs, files, the page's own API
-references/limits.md         size, CSP, Trusted Types, browsers and phones
-scripts/build.mjs            source + assets → install page
+skills/crafting-bookmarklets/
+├── SKILL.md                     the workflow the agent follows
+├── patterns/*.js                one working tool per pattern
+├── references/ideas.md          requests by area, mapped to patterns
+├── references/page-interop.md   typing into framework inputs, files, the page's own API
+├── references/limits.md         size, CSP, Trusted Types, browsers and phones
+└── scripts/build.mjs            source + assets → install page
+docs/demo.png                    the screenshot above
 ```
 
 </details>
