@@ -32,7 +32,7 @@ Tell your agent what you want instead. This skill has it pick the right kind of 
 
 ## Install
 
-Works with any agent that reads [Agent Skills](https://agentskills.io) (`SKILL.md`): Codex, Cursor, Gemini CLI, GitHub Copilot, Claude Code, OpenCode and more.
+Works with any agent that reads [Agent Skills](https://agentskills.io) (`SKILL.md`): Codex, Grok, Antigravity, Pi, Claude Code, OpenCode and more.
 
 **[skills](https://github.com/vercel-labs/skills) CLI**:
 
@@ -56,14 +56,13 @@ cp -R crafting-bookmarklets/skills/crafting-bookmarklets ~/.agents/skills/   # o
 
 | Agent | Skills folder |
 |---|---|
-| Shared (Codex, Amp and others scan it) | `~/.agents/skills` |
+| Shared (Codex, Grok, Pi and others scan it) | `~/.agents/skills` |
 | Codex | `~/.codex/skills` |
-| Cursor | `~/.cursor/skills` |
-| Gemini CLI | `~/.gemini/skills` |
-| GitHub Copilot | `~/.copilot/skills` |
+| Grok | `~/.grok/skills` |
+| Antigravity | `~/.gemini/config/skills` |
+| Pi | `~/.pi/agent/skills` |
 | Claude Code | `~/.claude/skills` |
 | OpenCode | `~/.config/opencode/skills` |
-| Windsurf | `~/.codeium/windsurf/skills` |
 
 Then ask your agent: *"Make me a bookmarklet that …"*
 
