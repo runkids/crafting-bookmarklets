@@ -21,6 +21,8 @@ for everyday browsing, writing, studying and work.
 
 You keep doing the same small things on web pages: darkening a page that is too bright, counting the words in a draft, copying a table into a spreadsheet. A browser extension is too much for that, and writing a bookmarklet that survives real websites is fiddly.
 
+Bookmarklets are not new: every desktop browser has run them for more than twenty years, with no store and no review. What kept most people away was writing one that survives real websites. That part is now the agent's job.
+
 Tell your agent what you want instead. This skill has it pick the right kind of bookmarklet, build it, test it on a real page, and hand you **one HTML file**. Open it, drag the button to your bookmarks bar, done. Send the same file to family, classmates or colleagues and they install it the same way.
 
 - **Nothing to install.** No store, no account, no permission prompts.
