@@ -30,7 +30,9 @@ Tell your agent what you want instead. This skill has it pick the right kind of 
 
 ## Install
 
-**[skills](https://github.com/vercel-labs/skills) CLI**, for Claude Code, Codex, Cursor and other agents:
+Works with any agent that reads [Agent Skills](https://agentskills.io) (`SKILL.md`): Codex, Cursor, Gemini CLI, GitHub Copilot, Claude Code, OpenCode and more.
+
+**[skills](https://github.com/vercel-labs/skills) CLI**:
 
 ```bash
 npx skills add runkids/crafting-bookmarklets
@@ -43,12 +45,23 @@ skillshare install runkids/crafting-bookmarklets
 skillshare sync
 ```
 
-**By hand**, for Claude Code:
+**By hand**: copy `skills/crafting-bookmarklets` into your agent's skills folder.
 
 ```bash
 git clone https://github.com/runkids/crafting-bookmarklets
-cp -R crafting-bookmarklets/skills/crafting-bookmarklets ~/.claude/skills/
+cp -R crafting-bookmarklets/skills/crafting-bookmarklets ~/.agents/skills/   # or your agent's folder below
 ```
+
+| Agent | Skills folder |
+|---|---|
+| Shared (Codex, Amp and others scan it) | `~/.agents/skills` |
+| Codex | `~/.codex/skills` |
+| Cursor | `~/.cursor/skills` |
+| Gemini CLI | `~/.gemini/skills` |
+| GitHub Copilot | `~/.copilot/skills` |
+| Claude Code | `~/.claude/skills` |
+| OpenCode | `~/.config/opencode/skills` |
+| Windsurf | `~/.codeium/windsurf/skills` |
 
 Then ask your agent: *"Make me a bookmarklet that …"*
 
